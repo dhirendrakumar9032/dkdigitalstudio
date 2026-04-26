@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">School Website Sample</title>
+  <desc id="desc">Illustration representing an education website design.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F8FF" />
+      <stop offset="1" stop-color="#E8FFF3" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg2)" />
+  <rect x="110" y="84" width="980" height="552" rx="38" fill="#ffffff" stroke="#DCE4F4" stroke-width="4" />
+  <rect x="110" y="84" width="980" height="86" rx="38" fill="#EBF2FF" />
+  <rect x="158" y="121" width="168" height="18" rx="9" fill="#3A6AC8" />
+  <rect x="366" y="125" width="92" height="10" rx="5" fill="#8EA0C7" />
+  <rect x="478" y="125" width="92" height="10" rx="5" fill="#8EA0C7" />
+  <rect x="590" y="125" width="92" height="10" rx="5" fill="#8EA0C7" />
+  <rect x="866" y="114" width="174" height="38" rx="19" fill="#2DB6B1" />
+  <rect x="162" y="220" width="352" height="276" rx="22" fill="#E6EEFF" />
+  <rect x="560" y="220" width="474" height="52" rx="14" fill="#223A67" />
+  <rect x="560" y="294" width="428" height="18" rx="9" fill="#8E98AD" />
+  <rect x="560" y="324" width="410" height="18" rx="9" fill="#A3AEC6" />
+  <rect x="560" y="354" width="370" height="18" rx="9" fill="#BBC3D7" />
+  <rect x="560" y="410" width="220" height="94" rx="18" fill="#E9F9F7" />
+  <rect x="806" y="410" width="228" height="94" rx="18" fill="#FFF3DF" />
+  <rect x="560" y="534" width="474" height="44" rx="22" fill="#2DB6B1" />
+</svg>

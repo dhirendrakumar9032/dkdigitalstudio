@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Salon Website Sample</title>
+  <desc id="desc">Illustration representing a salon and shop website with booking sections.</desc>
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF5F8" />
+      <stop offset="1" stop-color="#F8F4FF" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg3)" />
+  <circle cx="108" cy="122" r="72" fill="#FBD7E4" />
+  <circle cx="1082" cy="596" r="96" fill="#E4D9FF" />
+  <rect x="130" y="92" width="940" height="536" rx="38" fill="#ffffff" stroke="#F0E3F4" stroke-width="4" />
+  <rect x="130" y="92" width="940" height="86" rx="38" fill="#FFF2F6" />
+  <rect x="178" y="128" width="158" height="14" rx="7" fill="#D44D78" />
+  <rect x="376" y="128" width="92" height="12" rx="6" fill="#C5A0B5" />
+  <rect x="486" y="128" width="92" height="12" rx="6" fill="#C5A0B5" />
+  <rect x="842" y="114" width="182" height="40" rx="20" fill="#1F3560" />
+  <rect x="174" y="220" width="540" height="216" rx="22" fill="#FEE8F0" />
+  <rect x="740" y="220" width="286" height="216" rx="22" fill="#EAF0FF" />
+  <rect x="174" y="464" width="256" height="128" rx="18" fill="#F6F9FF" stroke="#E7EBF5" stroke-width="3" />
+  <rect x="448" y="464" width="256" height="128" rx="18" fill="#F6F9FF" stroke="#E7EBF5" stroke-width="3" />
+  <rect x="722" y="464" width="304" height="128" rx="18" fill="#1F3560" />
+  <text x="818" y="539" fill="#ffffff" font-size="28" font-family="Arial, sans-serif" font-weight="700">Book Now</text>
+</svg>
